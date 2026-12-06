@@ -25,7 +25,7 @@ function App() {
   return (
     <div className="login-wrapper">
       <div className="login-card">
-        <h1>Transport</h1>
+        <h1>Dispatch That</h1>
         <p className="subtitle">Sign in to continue</p>
         <form onSubmit={handleSubmit}>
           <div className="field">
