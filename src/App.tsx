@@ -24,7 +24,7 @@ function App() {
   return (
     <div className="login-wrapper">
       <div className="login-card">
-        <h1>Despatch That</h1>
+        <img src="/logo.jpg" alt="Despatch That" className="logo" />
         <p className="subtitle">Sign in to continue</p>
         <form onSubmit={handleSubmit}>
           <div className="field">
