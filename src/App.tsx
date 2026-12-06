@@ -57,7 +57,6 @@ function App() {
             {loading ? 'Signing in…' : 'Log in'}
           </button>
         </form>
-        <p className="footer">Android • iPhone • Computer</p>
       </div>
     </div>
   )
